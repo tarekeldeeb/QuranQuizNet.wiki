@@ -1,5 +1,7 @@
 Welcome to the quranquiznet wiki!
 
-A simple todo list:
-* Native Google/Facebook login: https://github.com/srameshr/ionic-starter-oauth
-* 
+How to setup your development environment
+* install the latest [node](https://nodejs.org)
+* clone this [repo](https://github.com/tarekeldeeb/quranquiznet)
+* cd to your clone
+* npm install #This will get all dependencies, works on Windows, Mac and Linux.
